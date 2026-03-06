@@ -1,0 +1,136 @@
+# Unreal Engine Plugin .gitignore
+
+# Build artifacts
+Binaries/
+DerivedDataCache/
+ExternalDependencies/
+
+# Intermediate files
+Intermediate/
+obj/
+Build/
+
+# IDE and editor files
+.vs/
+.vscode/
+*.suo
+*.sln
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+
+# Visual Studio cache
+*.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Rider / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Compiled source
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.pch
+*.idb
+*.ilk
+*.res
+
+# Precompiled headers
+*.h.pch
+*.h.gch
+
+# Visual Studio files
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache
+*.exe.prev
+*.pdb.prev
+*.ilk
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+
+# Rider
+.idea/
+
+# Xcode (if ever used)
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+*.xcworkspace
+!default.xcworkspace
+
+# Generated UHT/Header tools
+UHT/
+Version.h
+Version.cpp
+
+# C++ compile flags
+*.rsp
+
+# Build systems
+CMakeLists.txt.user
+cmake_install.cmake
+install_manifest.txt
+
+# Third-party built files
+ThirdParty/lib/*.lib
+ThirdParty/bin/*.dll
+!ThirdParty/lib/README.md
+!ThirdParty/bin/README.md
+
+# Packaging / Distribution
+Saved/
+Packaging/
+
+# Crash reports
+Crashes/
+*.crash
+
+# Logs
+*.log
+Log.txt
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*~ 
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
